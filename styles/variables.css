@@ -1,3 +1,15 @@
 :root {
-  --bg-main: #1c1c1c;
+  --bg-main: #1c1c1c; /*#1c1c1c;*/
+
+  --bg-main-grey: #312F30;
+
+  --btn-color-orange: #F6762C;
+
+  --price-color-orange: #F6762C;
+
+  --font-color-grey: #c2c2c2;
+
+  --font-color-white: #F5f5f5;
+
+
 }
