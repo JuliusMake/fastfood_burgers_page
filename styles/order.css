@@ -1,0 +1,68 @@
+.order {
+  background: #312F30;
+  padding: 70px 0;
+}
+
+.order .container {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 90px;
+}
+
+.order-content {
+  max-width: 364px;
+}
+
+.order-img {
+  max-width: 470px;
+}
+
+.order-title {
+  font-size: 44px;
+  color: var(--font-color-white);
+  margin: 0 0 24px;
+}
+
+.order-description {
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--font-color-white);
+  opacity: 0.7;
+  margin-bottom: 13px;
+}
+
+.order-price-1 {
+  font-size: 20px;
+  color: var(--btn-color-orange);
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.order-price-2 {
+  font-size: 16px;
+  color: var(--btn-color-orange);
+  font-weight: 500;
+  letter-spacing: 1.6px;
+  opacity: 0.5;
+  text-decoration: line-through;
+  margin: 0;
+}
+
+.order-btn {
+  margin-top: 10px;
+  display: block;
+  width: 164px;
+  height: 50px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: normal;
+  background-color: var(--btn-color-orange);
+  color: var(--font-color-white);
+  text-transform: uppercase;
+  cursor: pointer;
+  flex-shrink: 0;
+}

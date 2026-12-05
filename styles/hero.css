@@ -1,6 +1,4 @@
 .hero {
-  /* box-sizing: border-box;
-  min-height: 100vh; */
   margin-top: -92px;
   padding: 280px 0;
   background-image: url('/assets/webp/home.webp');
@@ -17,24 +15,28 @@
 .hero-content {
   max-width: 514px;
 }
+
 .hero-subtitle {
   font-size: 14px;
   font-weight: 400;
   letter-spacing: 1.4px;
   color: var(--font-color-white);
 }
+
 .hero-title {
   margin: 7px 0 40px 0;
   font-size: 56px;
   font-weight: 500;
   color: var(--font-color-white);
 }
+
 .hero-description {
   font-size: 18px;
   font-weight: 300;
   color: var(--font-color-white);
   opacity: 0.7;
 }
+
 .hero-btn {
   margin: 30px 0 0 0;
   width: 164px;
